@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopLux — Premium E-Commerce</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="index.css"/>
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="#">Shop<span>Lux</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto gap-1">
+          <li class="nav-item"><a class="nav-link active" href="#hero">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#shop">Shop</a></li>
+          <li class="nav-item"><a class="nav-link" href="#collections">Collections</a></li>
+          <li class="nav-item"><a class="nav-link" href="#features">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+        </ul>
+        <div class="nav-icons d-flex align-items-center">
+          <a href="#" title="Search">&#x2315;</a>
+          <a href="#" title="Account">&#9711;</a>
+          <a href="#" title="Cart">&#x22C8;<span class="badge-cart">3</span></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-grain"></div>
+    <div class="hero-line"></div>
+    <div class="hero-line"></div>
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+          <p class="hero-eyebrow">✦ New Collection 2025</p>
+          <h1 class="hero-heading">
+            Curated for<br>the <em>Refined</em><br>Taste
+          </h1>
+          <p class="hero-sub">
+            Discover premium products crafted with intention. Each piece tells a story of exceptional quality and timeless design.
+          </p>
+          <div class="d-flex gap-3 flex-wrap">
+            <a href="#" class="btn-gold">Shop Now</a>
+            <a href="#" class="btn-outline-gold">View Lookbook</a>
+          </div>
+          <div class="d-flex gap-4 mt-5 hero-stats-row">
+            <div class="hero-stat">
+              <div class="num">12K+</div>
+              <div class="label">Products</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">98%</div>
+              <div class="label">Satisfaction</div>
+            </div>
+            <div class="hero-stat">
+              <div class="num">50+</div>
+              <div class="label">Brands</div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="hero-img-wrap">
+            <div class="hero-img-bg">
+            	<img src="https://images.pexels.com/photos/37137688/pexels-photo-37137688/free-photo-of-elegant-woman-in-vintage-evening-attire.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500" alt="Premium Luxury Product" class="img-fluid hero-image"/>
+              <div class="hero-product-mock">
+                <div class="mock-shape"></div>
+                <div class="mock-lines">
+                  <div class="mock-line"></div>
+                  <div class="mock-line"></div>
+                  <div class="mock-line"></div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-badge">✦ Premium Quality</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="promo-banner">
+    <div class="promo-track">
+      <span class="promo-item">Free shipping on orders over ₱2,000</span><span class="promo-dot">◆</span>
+      <span class="promo-item">New arrivals every week</span><span class="promo-dot">◆</span>
+      <span class="promo-item">Exclusive members-only deals</span><span class="promo-dot">◆</span>
+      <span class="promo-item">30-day hassle-free returns</span><span class="promo-dot">◆</span>
+      <span class="promo-item">Free shipping on orders over ₱2,000</span><span class="promo-dot">◆</span>
+      <span class="promo-item">New arrivals every week</span><span class="promo-dot">◆</span>
+      <span class="promo-item">Exclusive members-only deals</span><span class="promo-dot">◆</span>
+      <span class="promo-item">30-day hassle-free returns</span><span class="promo-dot">◆</span>
+    </div>
+  </div>
+
+  <section class="categories-section" id="collections">
+    <div class="container">
+      <div class="text-center mb-4">
+        <p class="section-eyebrow">Browse by</p>
+        <h2 class="section-heading">Categories</h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+      <div class="d-flex flex-wrap justify-content-center gap-2">
+        <button class="category-pill active">All</button>
+        <button class="category-pill">Electronics</button>
+        <button class="category-pill">Fashion</button>
+        <button class="category-pill">Home &amp; Living</button>
+        <button class="category-pill">Beauty</button>
+        <button class="category-pill">Sports</button>
+        <button class="category-pill">Books</button>
+        <button class="category-pill">Accessories</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="products-section" id="shop">
+    <div class="container">
+      <div class="row align-items-end mb-5">
+        <div class="col-md-8">
+          <p class="section-eyebrow">Handpicked for you</p>
+          <h2 class="section-heading">Featured Products</h2>
+          <div class="section-divider"></div>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="#" class="btn-outline-gold">View All</a>
+        </div>
+      </div>
+      <div class="row g-4">
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c1"></div>
+              <span class="product-tag tag-new">New</span>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Electronics</p>
+              <div class="stars">★★★★★ <span class="review-count">(128)</span></div>
+              <h3 class="product-name">Wireless Pro Headphones</h3>
+              <p class="product-desc">Studio-quality sound with 40hr battery life and active noise cancellation.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱4,299</span>
+                  <span class="product-price-old">₱5,500</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c2"></div>
+              <span class="product-tag tag-hot">Hot</span>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Fashion</p>
+              <div class="stars">★★★★☆ <span class="review-count">(94)</span></div>
+              <h3 class="product-name">Indigo Linen Jacket</h3>
+              <p class="product-desc">Relaxed silhouette in premium breathable linen. Perfect for all seasons.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱2,850</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c3"></div>
+              <span class="product-tag tag-sale">Sale</span>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Home &amp; Living</p>
+              <div class="stars">★★★★★ <span class="review-count">(57)</span></div>
+              <h3 class="product-name">Ceramic Diffuser Set</h3>
+              <p class="product-desc">Handcrafted aromatherapy diffuser with 5 essential oil blends included.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱1,199</span>
+                  <span class="product-price-old">₱1,800</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c4"></div>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Beauty</p>
+              <div class="stars">★★★★☆ <span class="review-count">(203)</span></div>
+              <h3 class="product-name">Rose Glow Serum</h3>
+              <p class="product-desc">24-hour hydration with rosehip oil and vitamin C for radiant skin.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱980</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c5"></div>
+              <span class="product-tag tag-new">New</span>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Sports</p>
+              <div class="stars">★★★★★ <span class="review-count">(41)</span></div>
+              <h3 class="product-name">Ember Trail Runners</h3>
+              <p class="product-desc">Lightweight high-grip trail shoes engineered for peak performance.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱3,650</span>
+                  <span class="product-price-old">₱4,200</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-4">
+          <div class="product-card">
+            <div class="product-img">
+              <div class="product-img-inner c6"></div>
+              <span class="product-tag tag-hot">Hot</span>
+              <div class="wishlist-btn">♡</div>
+            </div>
+            <div class="product-body">
+              <p class="product-category">Accessories</p>
+              <div class="stars">★★★★★ <span class="review-count">(319)</span></div>
+              <h3 class="product-name">Amethyst Watch</h3>
+              <p class="product-desc">Swiss-movement timepiece with sapphire crystal and Italian leather strap.</p>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price">₱8,990</span>
+                </div>
+                <button class="btn-add">Add to Cart</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div></div>
+  </section>
+
+  <section class="features-section" id="features">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="section-eyebrow">Why ShopLux</p>
+        <h2 class="section-heading">The ShopLux Difference</h2>
+        <div class="section-divider mx-auto"></div>
+      </div>
+      <div class="row g-4">
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-card">
+            <span class="feature-icon">✦</span>
+            <div class="feature-title">Premium Curation</div>
+            <p class="feature-text">Every product is handpicked by our team for quality, design, and value.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-card">
+            <span class="feature-icon">⟳</span>
+            <div class="feature-title">Easy Returns</div>
+            <p class="feature-text">Not satisfied? Return within 30 days — no questions asked, no hassle.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-card">
+            <span class="feature-icon">⊡</span>
+            <div class="feature-title">Secure Payments</div>
+            <p class="feature-text">256-bit encryption on every transaction. Your data is always safe with us.</p>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3">
+          <div class="feature-card">
+            <span class="feature-icon">◎</span>
+            <div class="feature-title">Fast Delivery</div>
+            <p class="feature-text">Metro Manila same-day delivery. Nationwide shipping in 2–5 business days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+    <div class="container">
+      <div class="row gy-5">
+        <div class="col-lg-4">
+          <span class="footer-brand">Shop<span>Lux</span></span>
+          <p class="footer-tagline">Premium e-commerce for those who appreciate quality. Curated products, seamless shopping.</p>
+          <div class="footer-socials mt-4">
+            <a href="#">f</a>
+            <a href="#">in</a>
+            <a href="#">ig</a>
+            <a href="#">tw</a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Shop</p>
+          <ul class="footer-links">
+            <li><a href="#">New Arrivals</a></li>
+            <li><a href="#">Best Sellers</a></li>
+            <li><a href="#">Sale</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <p class="footer-heading">Help</p>
+          <ul class="footer-links">
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <p class="footer-heading">Stay in the Loop</p>
+          <p class="footer-newsletter-note">Get exclusive deals and new arrivals straight to your inbox.</p>
+          <div class="newsletter-input-wrap">
+            <input class="newsletter-input" type="email" placeholder="your@email.com"/>
+            <button class="newsletter-btn">→</button>
+          </div>
+          <p class="footer-spam-note">No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+      <hr class="footer-divider"/>
+      <div class="footer-bottom">
+        <span class="footer-copy">© 2025 ShopLux. All rights reserved.</span>
+        <div class="d-flex gap-3 footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
